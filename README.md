@@ -1,0 +1,1 @@
+# Shoppingly_X-in-Django-project
